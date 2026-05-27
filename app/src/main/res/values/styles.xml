@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--Estilo de todos los Titulols -->
+    <style name="fuente_titulos" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <!--Estilo de mensaje pequeño -->
+    <style name="fuente_chica1" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/gris_claro</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <!--Estilo de nombre artista -->
+    <style name="fuente_nombre_artista" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/gris_claro</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <!--Estilo de nombre canción -->
+    <style name="fuente_nombre_cancion" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">12.5sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <!--Estilo de nombre ritmo-->
+    <style name="fuente_nombre_ritmo" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/gris_claro</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <!--Estilo de nombre recomendada-->
+    <style name="fuente_nombre_recomendada" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/gris_claro</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <style name="fuente_tabs_inferiores" parent="TextAppearance.AppCompat">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+
+
+</resources>

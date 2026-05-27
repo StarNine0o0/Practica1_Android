@@ -1,0 +1,1048 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/black"
+        android:orientation="vertical">
+
+        <!-- Barra superior -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:orientation="horizontal">
+
+            <!--Boton de Profile o del icono -->
+            <LinearLayout
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_marginRight="@dimen/margen_derecho_boton"
+                android:background="@drawable/profile_botton"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="R"
+                    android:textColor="@color/white"
+                    android:textSize="15sp" />
+            </LinearLayout>
+            <!--boton All -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/alto_boton"
+                android:layout_marginRight="@dimen/margen_derecho_boton"
+                android:background="@drawable/active_botton"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/boton_todas"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+            <!--Boton Music -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/alto_boton"
+                android:layout_marginRight="@dimen/margen_derecho_boton"
+                android:background="@drawable/inactive_botton"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/boton_musica"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+            <!--Boton Podcast -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/alto_boton"
+                android:layout_marginRight="@dimen/margen_derecho_boton"
+                android:background="@drawable/inactive_botton"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginRight="20dp"
+                    android:text="@string/boton_podcast"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- scroll vertical-->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <!--el cuerpo de la pantalla  -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/black"
+                android:orientation="vertical"
+                android:padding="10dp"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <!--Barra de Botones-->
+
+
+                <!--mensaje pequeño -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/texto_mensaje"
+                    android:textAppearance="@style/fuente_chica1">
+
+                </TextView>
+                <!--Titulo Escuchar-->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/texto_titulo_escuchar"
+                    android:textAppearance="@style/fuente_titulos">
+
+                </TextView>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/alto_ancho_cover_chico"
+                        android:layout_height="@dimen/alto_ancho_cover_chico"
+                        android:layout_marginRight="10dp"
+                        android:background="@color/white"
+                        app:srcCompat="@drawable/ianndior" />
+
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Nombre de canción"
+                            android:textAppearance="@style/fuente_nombre_cancion" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Nombre del artista"
+                            android:textAppearance="@style/fuente_nombre_artista" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/alto_ancho_cover_chico"
+                        android:layout_height="@dimen/alto_ancho_cover_chico"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/baseline_more_vert_24" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/alto_ancho_cover_chico"
+                        android:layout_height="@dimen/alto_ancho_cover_chico"
+                        android:layout_marginRight="10dp"
+                        android:background="@color/white" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Nombre de canción"
+                            android:textAppearance="@style/fuente_nombre_cancion" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Nombre del artista"
+                            android:textAppearance="@style/fuente_nombre_artista" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/alto_ancho_cover_chico"
+                        android:layout_height="@dimen/alto_ancho_cover_chico"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/baseline_more_vert_24" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="@dimen/alto_ancho_cover_chico"
+                        android:layout_height="@dimen/alto_ancho_cover_chico"
+                        android:layout_marginRight="10dp"
+                        android:background="@color/white" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Nombre de canción"
+                            android:textAppearance="@style/fuente_nombre_cancion" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Nombre del artista"
+                            android:textAppearance="@style/fuente_nombre_artista" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <LinearLayout
+                        android:layout_width="@dimen/alto_ancho_cover_chico"
+                        android:layout_height="@dimen/alto_ancho_cover_chico"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:src="@drawable/baseline_more_vert_24" />
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+
+                <!--Titulo Ritmo-->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/texto_titulo_2"
+                    android:textAppearance="@style/fuente_titulos"></TextView>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!--Barra para entrar en ritmo -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <!--imagen 1 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="110dp"
+                                android:layout_height="110dp"
+                                app:cardCornerRadius="5dp">
+
+                                <ImageView
+                                    android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                    android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                    android:layout_marginRight="10dp"
+                                    android:background="@color/white"
+                                    app:srcCompat="@drawable/natakong" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                        <!--imagen 2 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="110dp"
+                                android:layout_height="110dp"
+                                app:cardCornerRadius="5dp">
+
+                                <ImageView
+                                    android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                    android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                    android:layout_marginRight="10dp"
+                                    android:background="@color/white"
+                                    app:srcCompat="@drawable/natamontana" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                        <!--imagen 3 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white"
+                                app:srcCompat="@drawable/victortas" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                        <!--imagen 4 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                        <!--imagen 5 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <!--Titulo Estaciones Recomendadas-->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/texto_titulo_3"
+                    android:textAppearance="@style/fuente_titulos"></TextView>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!--Barra Estaciones Recomendadas -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <!--imagen 1 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white"
+                                app:srcCompat="@drawable/a_mis_20" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                        <!--imagen 2 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white"
+                                app:srcCompat="@drawable/fzr" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                        <!--imagen 3 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white"
+                                app:srcCompat="@drawable/fzr2" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                        <!--imagen 4 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                        <!--imagen 5 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <!--Titulo Ritmo-->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="@string/texto_titulo_2"
+                    android:textAppearance="@style/fuente_titulos"></TextView>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!--Barra para entrar en ritmo -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <!--imagen 1 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="110dp"
+                                android:layout_height="110dp"
+                                app:cardCornerRadius="5dp">
+
+                                <ImageView
+                                    android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                    android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                    android:layout_marginRight="10dp"
+                                    android:background="@color/white"
+                                    app:srcCompat="@drawable/natakong" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                        <!--imagen 2 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <androidx.cardview.widget.CardView
+                                android:layout_width="110dp"
+                                android:layout_height="110dp"
+                                app:cardCornerRadius="5dp">
+
+                                <ImageView
+                                    android:layout_width="match_parent"
+                                    android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                    android:layout_marginRight="10dp"
+                                    android:background="@color/white"
+                                    app:srcCompat="@drawable/natamontana" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                        <!--imagen 3 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white"
+                                app:srcCompat="@drawable/victortas" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                        <!--imagen 4 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                        <!--imagen 5 en ritmo -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_height="@dimen/alto_ancho_cover_ritmo"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_ritmo" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+                <!--Titulo Estaciones Recomendadas-->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/texto_titulo_3"
+                    android:textAppearance="@style/fuente_titulos"></TextView>
+
+                <HorizontalScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <!--Barra Estaciones Recomendadas -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+
+                        <!--imagen 1 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white"
+                                app:srcCompat="@drawable/a_mis_20" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                        <!--imagen 2 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white"
+                                app:srcCompat="@drawable/fzr" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                        <!--imagen 3 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white"
+                                app:srcCompat="@drawable/fzr2" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                        <!--imagen 4 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                        <!--imagen 5 en recomendada -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="5dp"
+                            android:orientation="vertical">
+
+                            <ImageView
+                                android:layout_width="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_height="@dimen/alto_ancho_cover_recomendada"
+                                android:layout_marginRight="10dp"
+                                android:background="@color/white" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:maxLines="2"
+                                android:text="Texto"
+                                android:textAppearance="@style/fuente_nombre_recomendada" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </HorizontalScrollView>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+   <!--  barra reproductra-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:gravity="center_vertical"
+        android:layout_height="50dp"
+        android:padding="5dp"
+        android:background="@color/gris_tabs"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/linearLayout2">
+
+
+
+        <LinearLayout
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="39dp"
+                android:layout_height="39dp"
+                android:background="@drawable/natamontana"
+                android:layout_marginRight="10dp">
+            </ImageView>
+
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre de canción"
+                android:textAppearance="@style/fuente_nombre_cancion" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:text="Nombre del artista"
+                android:textAppearance="@style/fuente_nombre_artista" />
+
+        </LinearLayout>
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:layout_width="@dimen/alto_ancho_cover_chico"
+            android:layout_height="@dimen/alto_ancho_cover_chico"
+            android:gravity="center">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/baseline_speaker_24"
+                android:paddingLeft="2dp"/>
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/baseline_add_circle_outline_24"
+                android:paddingLeft="2dp"/>
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/baseline_play_arrow_24"
+                android:paddingLeft="2dp"/>
+
+
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+
+
+
+      <!--Tabs inferiores -->
+    <LinearLayout
+        android:id="@+id/linearLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/black_transparente"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="@+id/linearLayout">
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+        <!-- iconos inferiores -->
+        <LinearLayout
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/home">
+
+            </ImageView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="home"
+                android:textAppearance="@style/fuente_tabs_inferiores">
+
+            </TextView>
+        </LinearLayout>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/search">
+
+            </ImageView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="buscar"
+                android:textAppearance="@style/fuente_tabs_inferiores">
+
+            </TextView>
+        </LinearLayout>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/library">
+
+            </ImageView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="biblioteca"
+                android:textAppearance="@style/fuente_tabs_inferiores">
+
+            </TextView>
+        </LinearLayout>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <LinearLayout
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:background="@drawable/add">
+
+            </ImageView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="crear"
+                android:textAppearance="@style/fuente_tabs_inferiores">
+
+            </TextView>
+        </LinearLayout>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

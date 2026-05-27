@@ -1,0 +1,13 @@
+<resources>
+    <!--Titulos de Botones /sirve cambiar de idiomas -->
+    <string name="app_name">UTT6A</string>
+    <string name="boton_todas">All</string>
+    <string name="boton_musica">Music</string>
+    <string name="boton_podcast">Podcasts</string>
+
+    <!--Titulos de las secciones /sirve cambiar de idiomas -->
+    <string name="texto_mensaje">Explora una sesión basada en tus gustos musicales</string>
+    <string name="texto_titulo_escuchar">Escuchar ahora</string>
+    <string name="texto_titulo_2">Para entrar en ritmo</string>
+    <string name="texto_titulo_3">Estaciones recomendadas</string>
+</resources>
